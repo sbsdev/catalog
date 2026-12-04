@@ -146,6 +146,7 @@
   "Mapping between producer-raw and producer"
   {1   "Blista, Marburg"
    2   "BBH, Berlin"
+   3   "Blista (im Auftrag von DeBeSS), Marburg"
    4   "NBH, Hamburg"
    5   "BBH, München"
    6   "WBH, Münster"
